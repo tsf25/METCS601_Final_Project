@@ -1,0 +1,62 @@
+[
+  {
+    "id": "inventory-system",
+    "title": "Holiday Grocery Market — Inventory System",
+    "course": "MET CS 601",
+    "term": "Fall 2026",
+    "summary": "A React and Vite inventory management SPA featuring dynamic routing, product detail pages, and live inventory totals.",
+    "description": "Built as a multi-part frontend engineering project in React. The application loads seasonal grocery inventory from a local JSON model, calculates live unit and valuation totals with pure utility functions, and uses React Router for dynamic /product/:sku detail pages with invalid-SKU fallback handling and a custom SVG logo.",
+    "tech": ["React", "Vite", "React Router", "CSS Grid", "SVG"],
+    "highlights": [
+      "Client-side routing with persistent Header/Footer and dynamic URL parameters",
+      "Modular architecture separating models, utility functions, components, and pages",
+      "W3C-validated HTML5/CSS3 and zero Oxlint warnings"
+    ],
+    "github": "https://github.com/tsf25/METCS601_Inventory_System"
+  },
+  {
+    "id": "newsletter-signup",
+    "title": "Interactive Newsletter Application",
+    "course": "MET CS 601",
+    "term": "Fall 2026",
+    "summary": "A responsive frontend newsletter web application built with semantic HTML5, CSS3, and JavaScript DOM validation.",
+    "description": "Designed and implemented a clean newsletter interface focusing on semantic markup, accessible form controls, and client-side JavaScript validation. Handles user input feedback dynamically through DOM manipulation and responsive CSS layout rules.",
+    "tech": ["HTML5", "CSS3", "JavaScript", "DOM API", "Form Validation"],
+    "highlights": [
+      "Client-side input validation with clear inline DOM feedback",
+      "Responsive layout styled with hand-written CSS3",
+      "Validated against W3C HTML and CSS standards"
+    ],
+    "github": "https://github.com/tsf25/METCS601_Newsletter"
+  },
+  {
+    "id": "coffee-vending-machine",
+    "title": "Automated Beverage Vending Machine",
+    "course": "MET CS 665",
+    "term": "Fall 2026",
+    "summary": "An object-oriented Java application modeling a fully automatic coffee and tea vending machine with customizable condiments.",
+    "description": "Developed an extensible Java beverage brewing system supporting multiple coffee and tea varieties with configurable milk and sugar units. Structured around clean object-oriented principles, Maven build automation, and automated JUnit testing.",
+    "tech": ["Java", "OOP", "Maven", "JUnit", "UML"],
+    "highlights": [
+      "Clean class hierarchy for beverages and customizable condiment limits",
+      "Automated unit tests verifying brewing behavior and edge cases",
+      "Built and compiled cleanly using Maven"
+    ],
+    "github": "https://github.com/tsf25/METCS665_Coffee"
+  },
+  {
+    "id": "delivery-notification-system",
+    "title": "Delivery Notification System",
+    "course": "MET CS 665",
+    "term": "Fall 2026",
+    "summary": "A Java delivery notification system applying object-oriented design patterns, Maven, JUnit testing, and UML documentation.",
+    "description": "Designed and refactored a delivery notification system connecting retail shops with delivery drivers. Uses decoupled object-oriented design patterns to broadcast delivery requests cleanly, backed by JUnit unit tests and Mermaid UML class diagrams.",
+    "tech": ["Java", "Design Patterns", "Maven", "JUnit", "Mermaid UML"],
+    "highlights": [
+      "Decoupled shop-to-driver notifications using OOP design patterns",
+      "Clean package organization compiled with Maven",
+      "Verified with JUnit tests and documented with UML class diagrams"
+    ],
+    "github": "https://github.com/tsf25/METCS655_Delivery"
+  }
+]

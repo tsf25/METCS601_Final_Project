@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Tiansheng Fu Logo">
+  <rect x="2" y="2" width="60" height="60" rx="10" fill="#171a21" stroke="#66c0f4" stroke-width="2.5" />
+  <path d="M14 20 H34 V25 H26.5 V46 H21.5 V25 H14 Z" fill="#e5edf5" />
+  <path d="M37 20 H51 V25 H42 V31 H49 V36 H42 V46 H37 Z" fill="#66c0f4" />
+</svg>

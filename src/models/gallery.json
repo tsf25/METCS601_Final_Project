@@ -1,0 +1,56 @@
+[
+  {
+    "id": "bu-logo",
+    "title": "Boston University",
+    "category": "Boston",
+    "type": "logo",
+    "image": "/images/bu-logo.png",
+    "alt": "Boston University Terriers logo",
+    "caption": "Home of my M.S. in Software Development at Metropolitan College."
+  },
+  {
+    "id": "bu-met",
+    "title": "BU Metropolitan College",
+    "category": "Boston",
+    "type": "photo",
+    "image": "/images/met.jpg",
+    "alt": "Boston University Metropolitan College building exterior",
+    "caption": "Graduate coursework in frontend web development, Agile, and software design."
+  },
+  {
+    "id": "bu-campus",
+    "title": "Boston University & Charles River",
+    "category": "Boston",
+    "type": "photo",
+    "image": "/images/boston.jpg",
+    "alt": "Aerial sunset view of Boston University, the Center for Computing and Data Sciences, and the Charles River",
+    "caption": "Living and studying in Boston since starting my graduate program in 2025."
+  },
+  {
+    "id": "su-logo",
+    "title": "Syracuse University",
+    "category": "Syracuse",
+    "type": "logo",
+    "image": "/images/su-logo.png",
+    "alt": "Syracuse University Block S logo",
+    "caption": "Where I completed my undergraduate double major from 2019 to 2023."
+  },
+  {
+    "id": "su-whitman",
+    "title": "Whitman School of Management",
+    "category": "Syracuse",
+    "type": "photo",
+    "image": "/images/whitman.jpg",
+    "alt": "Syracuse University Whitman School of Management building at dusk",
+    "caption": "B.S. in Supply Chain Management and Business Analytics (financial analysis focus)."
+  },
+  {
+    "id": "syracuse-city",
+    "title": "Downtown Syracuse",
+    "category": "Syracuse",
+    "type": "photo",
+    "image": "/images/syracuse.jpg",
+    "alt": "Sunset view of Clinton Square in Downtown Syracuse, New York",
+    "caption": "Four years of undergraduate studies in Central New York."
+  }
+]
