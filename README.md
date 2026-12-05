@@ -47,7 +47,7 @@ The application uses `react-router-dom` with a persistent `Header` and `Footer` 
 
 ---
 
-## How to Run the Application(WIP)
+## How to Run the Application
 1. **Live Site:** https://tsf25finalproject.netlify.app/
 2. **local host:**
 - Open a terminal in the project root directory (`CS601_Final_Project_Fu`).
