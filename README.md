@@ -71,6 +71,8 @@ The application uses `react-router-dom` with a persistent `Header` and `Footer` 
 - MDN Web Docs — [Scalable Vector Graphics (SVG)](https://developer.mozilla.org/en-US/docs/Web/SVG)
 - Vite Documentation — [Static Asset Handling & Deploying a Static Site](https://vite.dev/guide/static-deploy.html)
 - Netlify Documentation — [Redirects and Rewrites for Single-Page Apps](https://docs.netlify.com/routing/redirects/rewrites-proxies/)
+- Project design ideas: https://m2.material.io/design/color/dark-theme.html
+- CSS organization helper: https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Organizing
 - CS601 Lecture demo for module 5 and 6.
 - CS601 Coursework from assignment 6, assignment 1, assignment 2.
 
