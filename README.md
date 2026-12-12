@@ -4,6 +4,7 @@
 **Course:** MET CS 601 — Frontend Web Application Development (Fall 2026)  
 **Live Site:** `https://tsf25finalproject.netlify.app/`
 **GitHub Repo:** https://github.com/tsf25/METCS601_Final_Project
+**Video presentation:** https://drive.google.com/file/d/1NcbvlqUvcZac9Mnav2SH5NclsllIyFOV/view?usp=sharing
 
 ---
 
